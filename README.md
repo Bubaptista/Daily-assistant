@@ -1,4 +1,4 @@
-# 🧠 meeting-os
+# 🧠 Daily assistant
 
 A personal productivity system that runs inside your terminal, powered by Claude Code.
 
